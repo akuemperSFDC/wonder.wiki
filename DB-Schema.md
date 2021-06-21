@@ -1,1 +1,1 @@
-[db schema](https://github.com/AKuemper/soloprojectdbschema/blob/main/Untitled%20(1).pdf)
+(https://github.com/AKuemper/soloprojectdbschema/blob/main/Untitled%20(1).pdf)
