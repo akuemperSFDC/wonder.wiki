@@ -1,1 +1,1 @@
-![](https://github.com/AKuemper/soloprojectdbschema/blob/main/Untitled%20(1).png)
+![](https://github.com/AKuemper/soloprojectdbschema/blob/main/Untitled%20(2).png)
