@@ -1,1 +1,1 @@
-![](https://github.com/AKuemper/soloprojectdbschema/blob/main/dbschema.pdf)
+[[https://github.com/AKuemper/soloprojectdbschema/blob/main/dbschema.pdf]]
